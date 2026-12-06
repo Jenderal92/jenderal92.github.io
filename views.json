@@ -1,4 +1,5 @@
 {
+  "CSRF-exploit-generator": 2,
   "Magneto-PolyShell": 4,
   "CVE-2026-49049": 41,
   "WP-CVE-2023-32243": 18,
@@ -130,7 +131,6 @@
   "CVE-2024-10508": 2,
   "CVE-2023-27350": 1,
   "CSV-to-JSON-Converter": 1,
-  "CSRF-exploit-generator": 2,
   "Cryptocurrency-Price-Tracker": 0,
   "Credit-Card-Generator-PY": 1,
   "Core-Web-Vitals-Monitor": 6,
